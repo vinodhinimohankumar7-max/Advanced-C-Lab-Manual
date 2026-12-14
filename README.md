@@ -55,7 +55,7 @@ Enter the age: 18
 Enter the name: Gokul
 Vaccine Eligibility: Yes
 Age: 18
-Name: Gokul
+Name: vino
 ```
 
 
